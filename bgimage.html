@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Image & Color</title>
+    <style>
+        .p {
+            background-color: aqua;
+            text-align: center;
+            color: black;
+            text-decoration: double;
+        }
+
+        span {
+            background-color: yellow;
+            color: black;
+        }
+
+        body {
+            background-image: url(lava.jpeg);
+            background-repeat: no-repeat;
+            background-size: auto;
+            background-attachment: scroll;
+        }
+
+        .none {
+            border: none;
+            color: #fff;
+            border-width: 5px;
+        }
+
+        .dashed {
+            border: dashed;
+            color: aqua;
+            border-width: 10px;
+        }
+
+        .dotted {
+            border: dotted;
+            color: bisque;
+            border-width: 11px;
+        }
+
+        .double {
+            border: double;
+            color: blue;
+            border-width: 12px;
+            border-spacing: 10px;
+        }
+
+        .solid {
+            border: solid;
+            color: black;
+            border-width: 13px;
+            border-spacing: 7px;
+        }
+
+        #p1 {
+            border: 5px solid black;
+            margin: 18px;
+        }
+
+        #p2 {
+            border: 5px solid black;
+            margin: 12px;
+        }
+
+        #p3 {
+            text-decoration: overline;
+            font-size: 40px;
+        }
+
+        #p4 {
+            text-decoration: underline;
+            font-size: 40px;
+            text-transform: uppercase;
+        }
+
+        #p5 {
+            text-decoration: line-through;
+            font-size: 40px;
+            text-transform: capitalize;
+            letter-spacing: 3px;
+            text-shadow: 2px 4px 5px blue;
+        }
+        #p5:hover{
+            color: bisque;
+            background-color: greenyellow;
+        }
+
+        #a1 {
+            color: blue;
+            font-size: 20px;
+            text-shadow: 3px 4px 2px pink;
+            text-align: center;
+            text-decoration: underline;
+            font-style: italic;
+        }
+        #a1:hover{
+            color: bisque;
+            background-color: greenyellow;
+        }
+
+        a:link {
+            color: red;
+        }
+
+        a:visited {
+            color: green;
+        }
+
+        a:hover {
+            color: hotpink;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>BG COLOR AND IMAGE</h1>
+    <p class="p">How are youuuuuuuuu!!!!</p>
+    <p class="p">My name is harsh bhardwaj <span>I am at meham</span></p>
+    <br><br>
+    <h1>BORDER</h1>
+    <p class="none">No Border</p>
+    <p class="dashed">Dashed border</p>
+    <p class="dotted">Dotted border</p>
+    <p class="solid">Solid border</p>
+    <p class="double">Double border</p><br><br>
+
+    <h1>Padding IN CSS</h1>
+    <p id="p1">CODEWITHHARRY (Without padding)</p>
+    <p id="p2">CODEWITHHARRY (With Padding)</p>
+
+    <h2>TEXT DECORATION</h2>
+    <p id="p3" style="text-decoration: overline underline; font-size: 40px;">Overline Text</p>
+    <p id="p4">Underline</p>
+    <p id="p5">line-through</p>
+
+    <h2 id="a1">Styling the A Tag...</h2>
+
+    <a href="www.youtube.com" target="_blank">Click To Visit Youtube....</a>
+
+
+
+
+
+
+</body>
+
+</html>

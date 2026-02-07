@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image_Property</title>
+    <style>
+        img {
+            width: 400px;
+            height: 350px;
+            border-radius: 20px;
+            opacity: 1;
+            filter: blur(2px) grayscale(90%) brightness(110%) contrast(30%) saturate(20%);
+        }
+
+        .button {
+            background-color: cyan;
+            color: white;
+            padding: 16px 20px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 4px 2px;
+            cursor: pointer;
+            box-shadow: 5px 2px yellowgreen;
+            border: 1px solid red;
+        }
+
+        nav ul li {
+            list-style: none;
+            padding: 5px;
+        }
+
+        li:hover {
+            color: blue;
+            background-color: cyan;
+            cursor: pointer;
+        }
+        .box{
+            width: 10vw;
+            height: 20vh;
+            border: 2px solid black;
+            overflow: auto hidden;
+        }
+    </style>
+</head>
+
+<body>
+    <img src="lava.jpeg" alt="Image">
+    <h2 style="text-align: center; color: black;">Button</h2>
+    <button class="button">Click Me.</button>
+    <a href="#" class="button1">Link Button</a>
+
+    <h2>List Items</h2>
+    <nav>
+        <ul style="display: flex;">
+            <li>Home</li>
+            <li>Contact</li>
+            <li>Department</li>
+        </ul>
+    </nav>
+
+    <h2>Text-Overflow</h2>
+    <div class="box">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio aut numquam minus non? Ea reprehenderit quis
+        magnam ad exercitationem ipsa nobis obcaecati consequatur molestias? Dolore quidem eos accusantium voluptate
+        aperiam laboriosam in, magni ullam illo nam iure possimus sunt atque doloremque voluptatum! Illum, aperiam
+        numquam!
+    </div>
+</body>
+
+</html>
